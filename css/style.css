@@ -1,0 +1,44 @@
+body{
+    background-color: #0F0F0F;
+}
+
+
+
+button{
+    padding: 25px;
+    padding-inline: 80px;
+    background-color: 
+#232D3F;
+    color: azure;
+    transition-duration: .1s ;
+    border: 2px #005B41 solid;
+}
+
+button:hover{
+    background-color: #008170;
+}
+
+h1{
+    color: 
+#005B41;
+    font-size: 80px;
+    font-weight:700;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h2{
+       color: 
+#005B41;
+    font-family: Times New Roman;
+    font-weight: 500;
+    font-size: 35px;
+}
+
+p{
+      color: 
+#005B41;
+    font-family: Times New Roman;
+    font-weight: 500;
+    font-size: 35px; 
+    max-width: 50%;
+    margin: auto;
+}
